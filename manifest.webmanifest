@@ -1,0 +1,21 @@
+{
+  "name": "SetMyPDF — Free Online PDF, Office & Audio Suite",
+  "short_name": "SetMyPDF",
+  "description": "Every tool you need to merge, split, compress, convert, edit, translate, OCR, and remove watermarks from PDFs, Office files, and MP3 audio 100% locally in your browser.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f5f2",
+  "theme_color": "#d92b2b",
+  "orientation": "any",
+  "lang": "en",
+  "categories": ["productivity", "utilities", "office"],
+  "icons": [
+    {
+      "src": "/og-image.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
